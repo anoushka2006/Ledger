@@ -63,6 +63,8 @@ Weeks and months with no transactions render as 0 instead of being skipped, so t
 | Data logic | Python, pandas |
 | Storage | CSV (this repo); swappable for SQLite |
 
+My private version runs on SQLite. This public repo uses CSV so anyone can run it without setting up a database.
+
 ---
 
 ## Architecture
